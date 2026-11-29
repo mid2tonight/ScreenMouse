@@ -52,7 +52,7 @@ Sie müssen keine Taste drücken und nicht warten, bis der Bildschirm umschaltet
 - Deutsch, Englisch, Koreanisch, Japanisch, Chinesisch (vereinfacht und traditionell), Spanisch, Französisch und Portugiesisch
 
 <p align="center">
-  <img src="images/settings.png" width="860" alt="Einstellungen von Screen Mouse mit den Optionen für Lizenz, automatische Updates, automatische Verbindung und Ruhezustand verhindern">
+  <img src="images/settings.png" width="400" alt="Einstellungen von Screen Mouse mit den Optionen für automatische Updates, automatische Verbindung und Ruhezustand verhindern">
 </p>
 
 ## Herunterladen
@@ -75,13 +75,5 @@ Frühere Versionen finden Sie auf der Seite [Releases](https://github.com/mid2to
    - **Linux:** Erlauben Sie die Ausführung der AppImage-Datei als Programm, und öffnen Sie sie anschließend. Unter Wayland ist GNOME 46 oder KDE Plasma 6.1 oder höher erforderlich.
 3. Geben Sie auf einem Computer den 4-stelligen Verbindungscode ein, der auf dem anderen Computer angezeigt wird, und wählen Sie dann **Verbinden** aus.
 4. Bewegen Sie den Zeiger an den Bildschirmrand. Um den Zeiger jederzeit auf diesen Computer zurückzuholen, drücken Sie **Strg+F12** (Ctrl+F12, die Taste ist änderbar).
-
-## Kostenloser Zeitraum und Lizenz
-
-Screen Mouse ist nach der Installation 1 Monat lang kostenlos, mit allen Standard-Funktionen (2 Computer, bis zu 3 Monitore). Zahlungsinformationen sind nicht erforderlich.
-
-Wenn Sie an der Aktion teilnehmen, erhalten Sie einen weiteren Monat kostenlos.
-
-Danach können Sie eine Jahreslizenz kaufen. Alle Tarife bieten dieselben Funktionen. Nur die Anzahl der Computer und Monitore unterscheidet sich.
 
 > Dieses Repository enthält nur Dokumentation und Release-Dateien. Der Quellcode ist nicht öffentlich.

@@ -52,7 +52,7 @@ Il n’y a aucun bouton à appuyer ni aucune attente pendant que l’écran basc
 - Français, anglais, coréen, japonais, chinois (simplifié et traditionnel), allemand, espagnol et portugais
 
 <p align="center">
-  <img src="images/settings.png" width="860" alt="Réglages de Screen Mouse avec les options de licence, de mise à jour automatique, de connexion automatique et Empêcher la veille">
+  <img src="images/settings.png" width="400" alt="Réglages de Screen Mouse avec les options de mise à jour automatique, de connexion automatique et Empêcher la veille">
 </p>
 
 ## Téléchargement
@@ -75,13 +75,5 @@ Les versions précédentes sont disponibles sur la page [Versions](https://githu
    - **Linux :** autorisez l’exécution du fichier AppImage en tant que programme, puis ouvrez-le. Sur Wayland, GNOME 46 ou KDE Plasma 6.1 ou version ultérieure est requis.
 3. Sur un ordinateur, entrez le code de connexion à 4 chiffres affiché sur l’autre ordinateur, puis sélectionnez **Connexion**.
 4. Déplacez le pointeur vers le bord de l’écran. Pour ramener le pointeur sur cet ordinateur à tout moment, appuyez sur **Ctrl+F12** (touche modifiable).
-
-## Période gratuite et licence
-
-Screen Mouse est gratuit pendant 1 mois après l’installation, avec toutes les fonctionnalités Standard (2 ordinateurs, jusqu’à 3 moniteurs). Aucune information de paiement n’est requise.
-
-En participant à la promotion, vous obtenez 1 mois gratuit supplémentaire.
-
-Ensuite, vous pouvez acheter une licence annuelle. Toutes les offres ont les mêmes fonctionnalités. Seul le nombre d’ordinateurs et de moniteurs change.
 
 > Ce dépôt contient uniquement la documentation et les fichiers de version. Le code source n’est pas public.

@@ -52,7 +52,7 @@ No hay que presionar ningún botón ni esperar a que cambie la pantalla, por lo 
 - Español, inglés, coreano, japonés, chino (simplificado y tradicional), alemán, francés y portugués
 
 <p align="center">
-  <img src="images/settings.png" width="860" alt="Ajustes de Screen Mouse con las opciones de licencia, actualización automática, conexión automática y evitar la suspensión">
+  <img src="images/settings.png" width="400" alt="Ajustes de Screen Mouse con las opciones de actualización automática, conexión automática y evitar la suspensión">
 </p>
 
 ## Descarga
@@ -75,13 +75,5 @@ Las versiones anteriores están disponibles en la página [Versiones](https://gi
    - **Linux:** permita que el archivo AppImage se ejecute como programa y, a continuación, ábralo. En Wayland, se requiere GNOME 46 o KDE Plasma 6.1 o posterior.
 3. En un equipo, escriba el código de conexión de 4 dígitos que se muestra en el otro equipo y, a continuación, seleccione **Conectar**.
 4. Mueva el puntero hasta el borde de la pantalla. Para devolver el puntero a este equipo en cualquier momento, pulse **Ctrl+F12** (esta tecla se puede cambiar).
-
-## Periodo gratuito y licencia
-
-Screen Mouse es gratuito durante 1 mes después de instalarlo, con todas las características de Standard (2 equipos, hasta 3 monitores). No se requiere información de pago.
-
-Si participa en la promoción, obtiene 1 mes gratis más.
-
-Después, puede comprar una licencia anual. Todos los planes tienen las mismas características. Solo cambia el número de equipos y monitores.
 
 > Este repositorio contiene únicamente documentación y archivos de versión. El código fuente no es público.

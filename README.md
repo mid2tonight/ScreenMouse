@@ -52,7 +52,7 @@ There's no button to press and no wait for the display to switch over, so moving
 - English, Korean, Japanese, Chinese (Simplified and Traditional), German, Spanish, French, and Portuguese
 
 <p align="center">
-  <img src="images/settings.png" width="860" alt="Screen Mouse settings with license, auto-update, auto-connect, and prevent sleep options">
+  <img src="images/settings.png" width="400" alt="Screen Mouse settings with auto-update, auto-connect, and prevent sleep options">
 </p>
 
 ## Download
@@ -75,13 +75,5 @@ Previous versions are available on the [Releases](https://github.com/mid2tonight
    - **Linux:** Allow the AppImage file to run as a program, and then open it. On Wayland, GNOME 46 or KDE Plasma 6.1 or later is required.
 3. On one computer, enter the 4-digit connection code shown on the other computer, and then select **Connect**.
 4. Move the pointer to the edge of the screen. To bring the pointer back to this computer at any time, press **Ctrl+F12** (you can change this key).
-
-## Free period and license
-
-Screen Mouse is free for 1 month after you install it, with all Standard features (2 computers, up to 3 monitors). No payment information is required.
-
-If you join the promotion, you get 1 more month free.
-
-After that, you can buy a yearly license. All plans have the same features. Only the number of computers and monitors differs.
 
 > This repository contains documentation and release files only. The source code is not public.
